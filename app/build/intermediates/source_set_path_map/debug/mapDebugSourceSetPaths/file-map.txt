@@ -1,0 +1,54 @@
+com.fittrack.app-lifecycle-viewmodel-2.7.0-0 C:\Users\diogo\.gradle\caches\transforms-3\0391e40555fab621c63bfae73b8bca16\transformed\lifecycle-viewmodel-2.7.0\res
+com.fittrack.app-startup-runtime-1.1.1-1 C:\Users\diogo\.gradle\caches\transforms-3\045a35d1a020e163ad1d8fcaa2049815\transformed\startup-runtime-1.1.1\res
+com.fittrack.app-window-1.0.0-2 C:\Users\diogo\.gradle\caches\transforms-3\057069517372b9609be4ba9765e63ac5\transformed\window-1.0.0\res
+com.fittrack.app-lifecycle-livedata-core-ktx-2.7.0-3 C:\Users\diogo\.gradle\caches\transforms-3\0d7ac2d445cfc019ccf64681309f0b73\transformed\lifecycle-livedata-core-ktx-2.7.0\res
+com.fittrack.app-work-runtime-2.9.0-4 C:\Users\diogo\.gradle\caches\transforms-3\19ef781fc9bbbaa45312f6ec4568a439\transformed\work-runtime-2.9.0\res
+com.fittrack.app-lifecycle-runtime-ktx-2.7.0-5 C:\Users\diogo\.gradle\caches\transforms-3\21f812322ced8efa765ff5688fc3b8a2\transformed\lifecycle-runtime-ktx-2.7.0\res
+com.fittrack.app-sqlite-framework-2.4.0-6 C:\Users\diogo\.gradle\caches\transforms-3\2332aa57d423226799598598d10eb830\transformed\sqlite-framework-2.4.0\res
+com.fittrack.app-lifecycle-livedata-core-2.7.0-7 C:\Users\diogo\.gradle\caches\transforms-3\2e76c2a86d1da1406d104a1ab1a9f1c1\transformed\lifecycle-livedata-core-2.7.0\res
+com.fittrack.app-core-splashscreen-1.0.1-8 C:\Users\diogo\.gradle\caches\transforms-3\35cf8cbbfac0b5d805cc79971a762be1\transformed\core-splashscreen-1.0.1\res
+com.fittrack.app-room-runtime-2.6.1-9 C:\Users\diogo\.gradle\caches\transforms-3\38e00cca6d3fe4491db56c775b51342a\transformed\room-runtime-2.6.1\res
+com.fittrack.app-sqlite-2.4.0-10 C:\Users\diogo\.gradle\caches\transforms-3\3d6c397ce75762470bd4858abb554f0b\transformed\sqlite-2.4.0\res
+com.fittrack.app-core-1.12.0-11 C:\Users\diogo\.gradle\caches\transforms-3\3e998e169696e9da2df8e686400da5ea\transformed\core-1.12.0\res
+com.fittrack.app-drawerlayout-1.1.1-12 C:\Users\diogo\.gradle\caches\transforms-3\450da67d48928c51c76b8e31af2e7555\transformed\drawerlayout-1.1.1\res
+com.fittrack.app-core-runtime-2.2.0-13 C:\Users\diogo\.gradle\caches\transforms-3\4696ff5d1aec7545b92a242397b87487\transformed\core-runtime-2.2.0\res
+com.fittrack.app-lifecycle-viewmodel-savedstate-2.7.0-14 C:\Users\diogo\.gradle\caches\transforms-3\49c621e76f1ae11f54d326c412c1451c\transformed\lifecycle-viewmodel-savedstate-2.7.0\res
+com.fittrack.app-navigation-fragment-2.7.7-15 C:\Users\diogo\.gradle\caches\transforms-3\4fd1db499f1eff373e2a6b03951c2e0b\transformed\navigation-fragment-2.7.7\res
+com.fittrack.app-appcompat-resources-1.6.1-16 C:\Users\diogo\.gradle\caches\transforms-3\52dc69f958c0dce76495d8a177c56ad7\transformed\appcompat-resources-1.6.1\res
+com.fittrack.app-navigation-runtime-2.7.7-17 C:\Users\diogo\.gradle\caches\transforms-3\5f06d61025394ac61f6776551598c972\transformed\navigation-runtime-2.7.7\res
+com.fittrack.app-profileinstaller-1.3.0-18 C:\Users\diogo\.gradle\caches\transforms-3\6040b010d93caf97c9ee8226bdfb69bd\transformed\profileinstaller-1.3.0\res
+com.fittrack.app-customview-poolingcontainer-1.0.0-19 C:\Users\diogo\.gradle\caches\transforms-3\6129d8eb756daa83571ce66ad40e7c43\transformed\customview-poolingcontainer-1.0.0\res
+com.fittrack.app-lifecycle-service-2.7.0-20 C:\Users\diogo\.gradle\caches\transforms-3\629a988c6ccd560d438f1a674e68340b\transformed\lifecycle-service-2.7.0\res
+com.fittrack.app-savedstate-ktx-1.2.1-21 C:\Users\diogo\.gradle\caches\transforms-3\6bc034828228151676caf148d35c4dcc\transformed\savedstate-ktx-1.2.1\res
+com.fittrack.app-slidingpanelayout-1.2.0-22 C:\Users\diogo\.gradle\caches\transforms-3\6d342554eb7dec3ecb4aed99e7ee8bfb\transformed\slidingpanelayout-1.2.0\res
+com.fittrack.app-lifecycle-viewmodel-ktx-2.7.0-23 C:\Users\diogo\.gradle\caches\transforms-3\6e2bc541ed2bd8254f4b31c1355b0b53\transformed\lifecycle-viewmodel-ktx-2.7.0\res
+com.fittrack.app-appcompat-1.6.1-24 C:\Users\diogo\.gradle\caches\transforms-3\70150c7ef4356323ad2a9fcf21b9beb1\transformed\appcompat-1.6.1\res
+com.fittrack.app-activity-1.8.0-25 C:\Users\diogo\.gradle\caches\transforms-3\702a8c58d800048a6b9bc365be068f8f\transformed\activity-1.8.0\res
+com.fittrack.app-navigation-ui-2.7.7-26 C:\Users\diogo\.gradle\caches\transforms-3\71b1c8ff407f57a53eef9c78e8876fff\transformed\navigation-ui-2.7.7\res
+com.fittrack.app-material-1.11.0-27 C:\Users\diogo\.gradle\caches\transforms-3\764f4f13e0261f9c83a8da5fb67844a2\transformed\material-1.11.0\res
+com.fittrack.app-lifecycle-livedata-2.7.0-28 C:\Users\diogo\.gradle\caches\transforms-3\7f93593055dd5f973f1fc0c9e678a5c7\transformed\lifecycle-livedata-2.7.0\res
+com.fittrack.app-savedstate-1.2.1-29 C:\Users\diogo\.gradle\caches\transforms-3\954c787ef84b9504d3ad654d1cfd054d\transformed\savedstate-1.2.1\res
+com.fittrack.app-cardview-1.0.0-30 C:\Users\diogo\.gradle\caches\transforms-3\963789b6e1dd17987c10806ebe665936\transformed\cardview-1.0.0\res
+com.fittrack.app-annotation-experimental-1.3.0-31 C:\Users\diogo\.gradle\caches\transforms-3\96a7e51f74d4d96205ca33e08aeae3d8\transformed\annotation-experimental-1.3.0\res
+com.fittrack.app-constraintlayout-2.1.4-32 C:\Users\diogo\.gradle\caches\transforms-3\acc56f3798599ac23b2ec97b1be9ca58\transformed\constraintlayout-2.1.4\res
+com.fittrack.app-recyclerview-1.3.2-33 C:\Users\diogo\.gradle\caches\transforms-3\adc1251ef301163deb9225ae14fbea21\transformed\recyclerview-1.3.2\res
+com.fittrack.app-lifecycle-runtime-2.7.0-34 C:\Users\diogo\.gradle\caches\transforms-3\b6ddc346cd06a8f76e6dd162b285921e\transformed\lifecycle-runtime-2.7.0\res
+com.fittrack.app-core-ktx-1.12.0-35 C:\Users\diogo\.gradle\caches\transforms-3\b6e09bf7acbda9f13d582f1d2927bbf2\transformed\core-ktx-1.12.0\res
+com.fittrack.app-fragment-1.6.2-36 C:\Users\diogo\.gradle\caches\transforms-3\b97f395fd1d12a34a22a84ab6f78499b\transformed\fragment-1.6.2\res
+com.fittrack.app-activity-ktx-1.8.0-37 C:\Users\diogo\.gradle\caches\transforms-3\bb9b4abd6ac51c9d117a2672d4af4be0\transformed\activity-ktx-1.8.0\res
+com.fittrack.app-fragment-ktx-1.6.2-38 C:\Users\diogo\.gradle\caches\transforms-3\c9ce2fda6f609367b580d38e37d967f2\transformed\fragment-ktx-1.6.2\res
+com.fittrack.app-lifecycle-process-2.7.0-39 C:\Users\diogo\.gradle\caches\transforms-3\ca9e64debe2ea99ef21b4567fb73b5b6\transformed\lifecycle-process-2.7.0\res
+com.fittrack.app-navigation-common-2.7.7-40 C:\Users\diogo\.gradle\caches\transforms-3\cea3af8e992e7c2c498e9d1a5f0b44cc\transformed\navigation-common-2.7.7\res
+com.fittrack.app-emoji2-views-helper-1.2.0-41 C:\Users\diogo\.gradle\caches\transforms-3\d5078f285bca7a56bab107e9e6798d40\transformed\emoji2-views-helper-1.2.0\res
+com.fittrack.app-room-ktx-2.6.1-42 C:\Users\diogo\.gradle\caches\transforms-3\de0e981d9e216269dd74bd0466e9f2c1\transformed\room-ktx-2.6.1\res
+com.fittrack.app-viewpager2-1.1.0-beta02-43 C:\Users\diogo\.gradle\caches\transforms-3\e9b90fe6e7828f11aa82783102951b38\transformed\viewpager2-1.1.0-beta02\res
+com.fittrack.app-coordinatorlayout-1.1.0-44 C:\Users\diogo\.gradle\caches\transforms-3\ec3b33ff9c821584a0693dc9b6751dd3\transformed\coordinatorlayout-1.1.0\res
+com.fittrack.app-emoji2-1.2.0-45 C:\Users\diogo\.gradle\caches\transforms-3\f101b5aa09efe06357e76a0207277e8a\transformed\emoji2-1.2.0\res
+com.fittrack.app-transition-1.4.1-46 C:\Users\diogo\.gradle\caches\transforms-3\ff97757c44d289c30b5064bc7d16fea1\transformed\transition-1.4.1\res
+com.fittrack.app-pngs-47 F:\Nova pasta\FitTrack\app\build\generated\res\pngs\debug
+com.fittrack.app-resValues-48 F:\Nova pasta\FitTrack\app\build\generated\res\resValues\debug
+com.fittrack.app-packageDebugResources-49 F:\Nova pasta\FitTrack\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.fittrack.app-packageDebugResources-50 F:\Nova pasta\FitTrack\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.fittrack.app-debug-51 F:\Nova pasta\FitTrack\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.fittrack.app-debug-52 F:\Nova pasta\FitTrack\app\src\debug\res
+com.fittrack.app-main-53 F:\Nova pasta\FitTrack\app\src\main\res

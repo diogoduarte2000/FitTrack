@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <stroke
+        android:width="@dimen/circular_stroke"
+        android:color="@color/progress_track" />
+    <solid android:color="@android:color/transparent" />
+    <size
+        android:width="@dimen/circular_progress_size"
+        android:height="@dimen/circular_progress_size" />
+</shape>

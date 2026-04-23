@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_dashboard">
+
+    <fragment
+        android:id="@+id/nav_dashboard"
+        android:name="com.fittrack.app.ui.dashboard.DashboardFragment"
+        android:label="@string/dashboard_titulo"
+        tools:layout="@layout/fragment_dashboard">
+        <action
+            android:id="@+id/action_dashboard_to_agua"
+            app:destination="@id/nav_agua"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+        <action
+            android:id="@+id/action_dashboard_to_metas"
+            app:destination="@id/nav_metas"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_peso"
+        android:name="com.fittrack.app.ui.peso.PesoFragment"
+        android:label="@string/peso_titulo"
+        tools:layout="@layout/fragment_peso" />
+
+    <fragment
+        android:id="@+id/nav_calorias"
+        android:name="com.fittrack.app.ui.calorias.CaloriasFragment"
+        android:label="@string/calorias_titulo"
+        tools:layout="@layout/fragment_calorias" />
+
+    <fragment
+        android:id="@+id/nav_treino"
+        android:name="com.fittrack.app.ui.treino.TreinoFragment"
+        android:label="@string/treino_titulo"
+        tools:layout="@layout/fragment_treino">
+        <action
+            android:id="@+id/action_treino_to_detalhe"
+            app:destination="@id/nav_treino_detalhe"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_treino_detalhe"
+        android:name="com.fittrack.app.ui.treino.TreinoDetalheFragment"
+        android:label="@string/treino_adicionar"
+        tools:layout="@layout/fragment_treino_detalhe" />
+
+    <fragment
+        android:id="@+id/nav_perfil"
+        android:name="com.fittrack.app.ui.perfil.PerfilFragment"
+        android:label="@string/perfil_titulo"
+        tools:layout="@layout/fragment_perfil" />
+
+    <fragment
+        android:id="@+id/nav_agua"
+        android:name="com.fittrack.app.ui.agua.AguaFragment"
+        android:label="@string/agua_titulo"
+        tools:layout="@layout/fragment_agua" />
+
+    <fragment
+        android:id="@+id/nav_metas"
+        android:name="com.fittrack.app.ui.metas.MetasFragment"
+        android:label="@string/metas_titulo"
+        tools:layout="@layout/fragment_metas" />
+
+</navigation>

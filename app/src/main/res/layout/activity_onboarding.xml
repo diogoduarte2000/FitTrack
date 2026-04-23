@@ -1,0 +1,275 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:colorBackground"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/spacing_lg">
+
+        <!-- Step indicator -->
+        <LinearLayout
+            android:id="@+id/stepIndicator"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/spacing_xl"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <View
+                android:id="@+id/step1"
+                android:layout_width="32dp"
+                android:layout_height="3dp"
+                android:layout_marginEnd="@dimen/spacing_sm"
+                android:background="@color/nothing_red" />
+
+            <View
+                android:id="@+id/step2"
+                android:layout_width="32dp"
+                android:layout_height="3dp"
+                android:layout_marginEnd="@dimen/spacing_sm"
+                android:background="@color/outline" />
+
+            <View
+                android:id="@+id/step3"
+                android:layout_width="32dp"
+                android:layout_height="3dp"
+                android:background="@color/outline" />
+        </LinearLayout>
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/onboardingTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="monospace"
+            android:letterSpacing="0.05"
+            android:text="@string/onboarding_passo1"
+            android:textColor="?attr/colorOnSurface"
+            android:textSize="@dimen/text_headline"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/onboardingSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_sm"
+            android:text="@string/onboarding_subtitulo"
+            android:textColor="@color/on_surface_variant"
+            android:textSize="@dimen/text_body" />
+
+        <!-- Form Container -->
+        <LinearLayout
+            android:id="@+id/formContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_xl"
+            android:orientation="vertical">
+
+            <!-- Step 1: Nome + Idade + Género -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/inputNome"
+                style="@style/Widget.FitTrack.TextInput"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/spacing_md"
+                android:hint="@string/perfil_nome">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/editNome"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="textPersonName"
+                    android:textColor="?attr/colorOnSurface" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/inputIdade"
+                style="@style/Widget.FitTrack.TextInput"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/spacing_md"
+                android:hint="@string/perfil_idade">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/editIdade"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="number"
+                    android:textColor="?attr/colorOnSurface" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/spacing_sm"
+                android:text="@string/perfil_genero"
+                android:textColor="@color/on_surface_variant"
+                android:textSize="@dimen/text_label"
+                android:textAllCaps="true"
+                android:letterSpacing="0.1" />
+
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/chipGroupGenero"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/spacing_md"
+                app:singleSelection="true">
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipMasculino"
+                    style="@style/Widget.FitTrack.Chip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/perfil_masculino"
+                    android:textColor="?attr/colorOnSurface" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipFeminino"
+                    style="@style/Widget.FitTrack.Chip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/perfil_feminino"
+                    android:textColor="?attr/colorOnSurface" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipOutro"
+                    style="@style/Widget.FitTrack.Chip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/perfil_outro"
+                    android:textColor="?attr/colorOnSurface" />
+            </com.google.android.material.chip.ChipGroup>
+
+            <!-- Step 2: Altura + Nivel Atividade (initially hidden) -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/inputAltura"
+                style="@style/Widget.FitTrack.TextInput"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/spacing_md"
+                android:hint="@string/perfil_altura"
+                android:visibility="gone">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/editAltura"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="numberDecimal"
+                    android:textColor="?attr/colorOnSurface" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <TextView
+                android:id="@+id/labelAtividade"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/spacing_sm"
+                android:text="@string/perfil_nivel_atividade"
+                android:textColor="@color/on_surface_variant"
+                android:textSize="@dimen/text_label"
+                android:textAllCaps="true"
+                android:letterSpacing="0.1"
+                android:visibility="gone" />
+
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/chipGroupAtividade"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/spacing_md"
+                android:visibility="gone"
+                app:singleSelection="true">
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipSedentario"
+                    style="@style/Widget.FitTrack.Chip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/perfil_sedentario"
+                    android:textColor="?attr/colorOnSurface" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipModerado"
+                    style="@style/Widget.FitTrack.Chip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/perfil_moderado"
+                    android:textColor="?attr/colorOnSurface" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipAtivo"
+                    style="@style/Widget.FitTrack.Chip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/perfil_ativo"
+                    android:textColor="?attr/colorOnSurface" />
+            </com.google.android.material.chip.ChipGroup>
+
+            <!-- Step 3: Objetivo (initially hidden) -->
+            <TextView
+                android:id="@+id/labelObjetivo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/spacing_sm"
+                android:text="@string/perfil_objetivo"
+                android:textColor="@color/on_surface_variant"
+                android:textSize="@dimen/text_label"
+                android:textAllCaps="true"
+                android:letterSpacing="0.1"
+                android:visibility="gone" />
+
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/chipGroupObjetivo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/spacing_md"
+                android:visibility="gone"
+                app:singleSelection="true">
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipPerderPeso"
+                    style="@style/Widget.FitTrack.Chip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/perfil_perder_peso"
+                    android:textColor="?attr/colorOnSurface" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipGanharMusculo"
+                    style="@style/Widget.FitTrack.Chip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/perfil_ganhar_musculo"
+                    android:textColor="?attr/colorOnSurface" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipManter"
+                    style="@style/Widget.FitTrack.Chip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/perfil_manter"
+                    android:textColor="?attr/colorOnSurface" />
+            </com.google.android.material.chip.ChipGroup>
+        </LinearLayout>
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <!-- Navigation Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnProximo"
+            style="@style/Widget.FitTrack.Button.Primary"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/button_height"
+            android:layout_marginTop="@dimen/spacing_lg"
+            android:text="@string/onboarding_proximo" />
+
+    </LinearLayout>
+</ScrollView>

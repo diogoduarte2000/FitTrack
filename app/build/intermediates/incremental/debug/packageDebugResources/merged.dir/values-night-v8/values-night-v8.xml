@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="background">#000000</color>
+    <color name="bottom_nav_bg">#0A0A0A</color>
+    <color name="chart_fill">#FFFFFF</color>
+    <color name="chart_grid">#333333</color>
+    <color name="chart_line">#FFFFFF</color>
+    <color name="nav_bar">#000000</color>
+    <color name="on_background">#FFFFFF</color>
+    <color name="on_surface">#E0E0E0</color>
+    <color name="on_surface_variant">#9E9E9E</color>
+    <color name="outline">#333333</color>
+    <color name="outline_variant">#252525</color>
+    <color name="progress_fill">#FFFFFF</color>
+    <color name="progress_track">#2A2A2A</color>
+    <color name="status_bar">#000000</color>
+    <color name="surface">#1A1A1A</color>
+    <color name="surface_variant">#2A2A2A</color>
+    <style name="Theme.FitTrack" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/nothing_red</item>
+        <item name="colorPrimaryContainer">@color/nothing_red_dark</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="colorSecondary">@color/on_background</item>
+        <item name="colorOnSecondary">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/on_surface</item>
+        <item name="colorSurfaceVariant">@color/surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/on_surface_variant</item>
+        <item name="colorOutline">@color/outline</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="android:statusBarColor">@color/status_bar</item>
+        <item name="android:navigationBarColor">@color/nav_bar</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar" ns1:targetApi="27">false</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="bottomNavigationStyle">@style/Widget.FitTrack.BottomNav</item>
+        <item name="materialCardViewStyle">@style/Widget.FitTrack.Card</item>
+    </style>
+</resources>

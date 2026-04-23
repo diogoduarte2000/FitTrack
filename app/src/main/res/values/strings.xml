@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FitTrack</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_peso">Peso</string>
+    <string name="nav_calorias">Calorias</string>
+    <string name="nav_treino">Treino</string>
+    <string name="nav_perfil">Perfil</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_titulo">Dashboard</string>
+    <string name="dashboard_peso_atual">Peso Atual</string>
+    <string name="dashboard_calorias_hoje">Calorias Hoje</string>
+    <string name="dashboard_agua_hoje">Água Hoje</string>
+    <string name="dashboard_ultimo_treino">Último Treino</string>
+    <string name="dashboard_sem_dados">Sem dados</string>
+    <string name="dashboard_variacao">%+.1f kg</string>
+    <string name="dashboard_cal_progresso">%d / %d kcal</string>
+    <string name="dashboard_agua_progresso">%d / %d copos</string>
+
+    <!-- Peso / IMC -->
+    <string name="peso_titulo">Peso &amp; IMC</string>
+    <string name="peso_atual">Peso Atual</string>
+    <string name="peso_kg">kg</string>
+    <string name="peso_imc">IMC</string>
+    <string name="peso_meta">Meta de Peso</string>
+    <string name="peso_adicionar">Adicionar Peso</string>
+    <string name="peso_introduzir">Introduzir peso (kg)</string>
+    <string name="peso_historico">Histórico</string>
+    <string name="peso_30_dias">30 dias</string>
+    <string name="peso_90_dias">90 dias</string>
+    <string name="imc_abaixo">Abaixo do peso</string>
+    <string name="imc_normal">Normal</string>
+    <string name="imc_sobrepeso">Sobrepeso</string>
+    <string name="imc_obesidade">Obesidade</string>
+
+    <!-- Calorias -->
+    <string name="calorias_titulo">Calorias</string>
+    <string name="calorias_objetivo">Objetivo Calórico</string>
+    <string name="calorias_consumidas">Consumidas</string>
+    <string name="calorias_restantes">Restantes</string>
+    <string name="calorias_kcal">kcal</string>
+    <string name="calorias_adicionar">Adicionar Refeição</string>
+    <string name="calorias_nome">Nome da refeição</string>
+    <string name="calorias_quantidade">Calorias (kcal)</string>
+    <string name="calorias_pequeno_almoco">Pequeno-almoço</string>
+    <string name="calorias_almoco">Almoço</string>
+    <string name="calorias_jantar">Jantar</string>
+    <string name="calorias_snacks">Snacks</string>
+    <string name="calorias_historico_7dias">Últimos 7 dias</string>
+    <string name="calorias_gastas_treino">Gastas no treino</string>
+
+    <!-- Água / Hidratação -->
+    <string name="agua_titulo">Hidratação</string>
+    <string name="agua_objetivo">Objetivo Diário</string>
+    <string name="agua_copos">copos</string>
+    <string name="agua_adicionar">+ 1 copo</string>
+    <string name="agua_remover">- 1 copo</string>
+    <string name="agua_progresso">%d/%d</string>
+    <string name="agua_litros">≈ %.1f L</string>
+    <string name="agua_lembrete">Lembrete de Água</string>
+    <string name="agua_lembrete_intervalo">A cada %d horas</string>
+
+    <!-- Treino / Exercício -->
+    <string name="treino_titulo">Treino</string>
+    <string name="treino_adicionar">Adicionar Treino</string>
+    <string name="treino_tipo">Tipo de Treino</string>
+    <string name="treino_cardio">Cardio</string>
+    <string name="treino_musculacao">Musculação</string>
+    <string name="treino_flexibilidade">Flexibilidade</string>
+    <string name="treino_nome">Nome do exercício</string>
+    <string name="treino_duracao">Duração (min)</string>
+    <string name="treino_calorias">Calorias queimadas</string>
+    <string name="treino_series">Séries</string>
+    <string name="treino_reps">Repetições</string>
+    <string name="treino_peso_usado">Peso usado (kg)</string>
+    <string name="treino_distancia">Distância (km)</string>
+    <string name="treino_historico">Histórico de Treinos</string>
+    <string name="treino_resumo_semanal">Resumo Semanal</string>
+    <string name="treino_total_treinos">Total de treinos</string>
+    <string name="treino_total_minutos">Total de minutos</string>
+    <string name="treino_total_calorias">Total de calorias</string>
+    <string name="treino_sem_treinos">Nenhum treino registado</string>
+
+    <!-- Metas -->
+    <string name="metas_titulo">Metas</string>
+    <string name="metas_adicionar">Adicionar Meta</string>
+    <string name="meta_peso">Meta de Peso</string>
+    <string name="meta_calorias">Meta Calórica</string>
+    <string name="meta_treinos">Meta de Treinos</string>
+    <string name="meta_agua">Meta de Hidratação</string>
+    <string name="meta_valor_atual">Valor Atual</string>
+    <string name="meta_valor_objetivo">Valor Objetivo</string>
+    <string name="meta_data_alvo">Data Alvo</string>
+    <string name="meta_progresso">%d%%</string>
+    <string name="meta_atingida">Meta Atingida! 🎉</string>
+
+    <!-- Perfil -->
+    <string name="perfil_titulo">Perfil</string>
+    <string name="perfil_nome">Nome</string>
+    <string name="perfil_idade">Idade</string>
+    <string name="perfil_genero">Género</string>
+    <string name="perfil_altura">Altura (cm)</string>
+    <string name="perfil_nivel_atividade">Nível de Atividade</string>
+    <string name="perfil_objetivo">Objetivo Principal</string>
+    <string name="perfil_guardar">Guardar</string>
+    <string name="perfil_masculino">Masculino</string>
+    <string name="perfil_feminino">Feminino</string>
+    <string name="perfil_outro">Outro</string>
+    <string name="perfil_sedentario">Sedentário</string>
+    <string name="perfil_moderado">Moderado</string>
+    <string name="perfil_ativo">Ativo</string>
+    <string name="perfil_perder_peso">Perder Peso</string>
+    <string name="perfil_ganhar_musculo">Ganhar Músculo</string>
+    <string name="perfil_manter">Manter</string>
+    <string name="perfil_definicoes">Definições</string>
+    <string name="perfil_tema">Tema</string>
+    <string name="perfil_notificacoes">Notificações</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_bemvindo">Bem-vindo ao FitTrack</string>
+    <string name="onboarding_subtitulo">Controla o teu peso, dieta e treino</string>
+    <string name="onboarding_passo1">Fala-nos sobre ti</string>
+    <string name="onboarding_passo2">O teu corpo</string>
+    <string name="onboarding_passo3">O teu objetivo</string>
+    <string name="onboarding_proximo">Próximo</string>
+    <string name="onboarding_concluir">Começar</string>
+
+    <!-- Notificações -->
+    <string name="notif_canal_agua">Lembretes de Água</string>
+    <string name="notif_canal_peso">Lembrete de Peso</string>
+    <string name="notif_canal_motivacao">Motivação Diária</string>
+    <string name="notif_canal_metas">Metas</string>
+    <string name="notif_agua_titulo">💧 Hora de beber água!</string>
+    <string name="notif_agua_texto">Não te esqueças de te hidratar. Já bebeste água?</string>
+    <string name="notif_peso_titulo">⚖️ Regista o teu peso</string>
+    <string name="notif_peso_texto">Bom dia! Não te esqueças de registar o teu peso hoje.</string>
+    <string name="notif_meta_titulo">🎉 Parabéns!</string>
+    <string name="notif_meta_texto">Atingiste a tua meta de %s! Continua assim!</string>
+
+    <!-- Motivação -->
+    <string-array name="mensagens_motivacao">
+        <item>A consistência é a chave do progresso. Continua!</item>
+        <item>Cada passo conta. Tu estás no caminho certo.</item>
+        <item>O teu corpo é o teu templo. Cuida dele.</item>
+        <item>Não desistas. Os resultados vêm com o tempo.</item>
+        <item>Tu és mais forte do que pensas.</item>
+        <item>Um dia de cada vez. Tu consegues!</item>
+        <item>O sucesso é a soma de pequenos esforços.</item>
+        <item>Acredita em ti. O teu objetivo está ao alcance.</item>
+        <item>A disciplina é o caminho para a liberdade.</item>
+        <item>Transforma os teus hábitos, transforma a tua vida.</item>
+    </string-array>
+
+    <!-- Geral -->
+    <string name="guardar">Guardar</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="eliminar">Eliminar</string>
+    <string name="editar">Editar</string>
+    <string name="confirmar">Confirmar</string>
+    <string name="hoje">Hoje</string>
+    <string name="ontem">Ontem</string>
+    <string name="sem_dados">Sem dados disponíveis</string>
+    <string name="erro">Ocorreu um erro</string>
+</resources>

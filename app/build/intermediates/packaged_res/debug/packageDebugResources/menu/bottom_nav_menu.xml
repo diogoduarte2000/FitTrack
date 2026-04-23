@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_dashboard"
+        android:icon="@drawable/ic_dashboard"
+        android:title="@string/nav_dashboard" />
+    <item
+        android:id="@+id/nav_peso"
+        android:icon="@drawable/ic_peso"
+        android:title="@string/nav_peso" />
+    <item
+        android:id="@+id/nav_calorias"
+        android:icon="@drawable/ic_calorias"
+        android:title="@string/nav_calorias" />
+    <item
+        android:id="@+id/nav_treino"
+        android:icon="@drawable/ic_treino"
+        android:title="@string/nav_treino" />
+    <item
+        android:id="@+id/nav_perfil"
+        android:icon="@drawable/ic_perfil"
+        android:title="@string/nav_perfil" />
+</menu>
